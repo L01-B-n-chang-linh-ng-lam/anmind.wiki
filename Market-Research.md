@@ -1,4 +1,4 @@
-## 1. Tổng Quan Nghiên Cứu
+# 1. Tổng Quan Nghiên Cứu
 
 Phần nghiên cứu này phân tích 5 ứng dụng tiêu biểu trong lĩnh vực thiền định, sức khỏe tinh thần và tập trung:
 
