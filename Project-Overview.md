@@ -8,7 +8,9 @@ Thay vì là một công cụ thiền mang tính ràng buộc hoặc yêu cầu 
 
 ## Ba chức năng chính
 
-### 1. Reset System – Cấp cứu tâm trí tức thời
+### 1️⃣ Reset System – Cấp cứu tâm trí tức thời
+
+#### 🔍 Mô tả chi tiết
 
 Reset System là tính năng trung tâm của AnMind, được thiết kế để giải tỏa căng thẳng chỉ trong 1–3 phút.
 
@@ -20,9 +22,31 @@ Hệ thống bao gồm:
 
 Tính năng này cho phép người dùng nhanh chóng lấy lại sự tập trung và ổn định cảm xúc, ngay cả trong những tình huống không có kết nối internet hoặc thời gian hạn chế.
 
+#### 👩‍🎓 Câu chuyện người dùng
+
+Vũ, sinh viên năm 4, đang ngồi trước phòng thi cuối kỳ môn Phát triển Ứng dụng trên Thiết bị Di động.
+
+Cậu học đủ. Nhưng khi bước vào hành lang, tim bắt đầu đập nhanh.
+Tay lạnh. Đầu óc trống rỗng.
+
+Vũ mở AnMind.  
+Chọn “Reset 3 phút”.
+
+Điện thoại rung theo nhịp thở.  
+Không cần nhìn màn hình.  
+Chỉ cần làm theo.
+
+Sau 180 giây, nhịp tim chậm lại.  
+Tâm trí ổn định hơn.
+
+Vũ bước vào phòng thi không phải với sự tự tin tuyệt đối —  
+mà với trạng thái có thể kiểm soát được.
+
 ---
 
-### 2. Trạm thiền đồng bộ – Cùng nhau tĩnh lặng
+### 2️⃣ Trạm thiền đồng bộ – Cùng nhau tĩnh lặng
+
+#### 🔍 Mô tả chi tiết
 
 Trạm thiền đồng bộ tạo ra một không gian kết nối theo thời gian thực, nơi người dùng có thể thiền cùng cộng đồng hoặc người hướng dẫn (Master).
 
@@ -34,9 +58,30 @@ Mục tiêu của tính năng này là:
 
 Sự đồng hành của cộng đồng và chuyên gia giúp quá trình rèn luyện tâm trí trở nên tự nhiên, bền vững và dễ tiếp cận hơn.
 
+
+#### 👨‍🎓 Câu chuyện người dùng
+
+Vinh, 22 tuổi, vừa tốt nghiệp và đang tìm việc.
+
+Mỗi lần nhận email từ chối, anh cảm thấy hụt hẫng.  
+Anh từng thử thiền một mình nhưng bỏ sau vài ngày.
+
+Tối đó, Vinh tham gia “Trạm 21:30”.
+
+Màn hình hiển thị:
+> 246 người đang thiền cùng bạn.
+
+Không ai nói chuyện.
+Không ai biết anh là ai.
+Nhưng anh không còn cảm giác chiến đấu một mình.
+
+Sau 7 ngày, Vinh bắt đầu quay lại đều đặn.
+
 ---
 
-### 3. Vệ sinh tâm trí & Theo dõi sức khỏe
+### 3️⃣ Vệ sinh tâm trí & Theo dõi sức khỏe
+
+#### 🔍 Mô tả chi tiết
 
 AnMind cung cấp hệ thống trực quan hóa tiến trình hồi phục tinh thần dựa trên các chỉ số khoa học.
 
@@ -47,6 +92,38 @@ Thông qua việc ghi nhận và phân tích trạng thái cảm xúc, người 
 * Chủ động điều chỉnh hành vi và thói quen
 
 Thay vì chỉ hiển thị dữ liệu khô khan, hệ thống hướng tới việc giúp người dùng hiểu rõ bản thân và phát triển nhận thức nội tâm một cách bền vững.
+
+#### 👩‍🎓 Câu chuyện người dùng
+
+Lâm Vũ, sinh viên năm cuối, đang thực tập và làm luận văn.
+
+Cô luôn cảm thấy mình “mệt”, nhưng không biết chính xác vì sao.
+
+Tuần đầu tiên, cô ghi mood mỗi tối.  
+Chỉ mất 10 giây.
+
+Tuần thứ hai, hệ thống hiển thị:
+
+- Stress cao nhất vào ngày có deadline
+- Sau mỗi Reset 2 phút, mức lo âu giảm trung bình 25%
+- Những ngày tham gia Trạm thiền, điểm cảm xúc ổn định hơn
+
+Lâm Vũ bắt đầu nhận ra:
+
+Không phải cô “yếu”.  
+Cô chỉ chưa có công cụ điều tiết đúng thời điểm.
+
+Hệ thống gợi ý:
+
+> “Bạn muốn đặt Reset tự động trước mỗi buổi thuyết trình?”
+
+Lâm Vũ đồng ý.
+
+Hai tuần sau, cô thấy mức stress trước thuyết trình giảm dần.  
+Cô bắt đầu chủ động dùng Reset trước khi áp lực tăng cao.
+
+Cô không chỉ theo dõi cảm xúc.  
+Cô thay đổi hành vi của mình.
 
 ---
 
