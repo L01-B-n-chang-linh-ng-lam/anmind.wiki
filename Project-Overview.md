@@ -12,7 +12,7 @@ Thay vì là một công cụ thiền mang tính ràng buộc hoặc yêu cầu 
 
 #### 🔍 Mô tả chi tiết
 
-Reset System là tính năng trung tâm của AnMind, được thiết kế để giải tỏa căng thẳng chỉ trong 1–3 phút.
+Reset System là tính năng trung tâm của AnMind, được thiết kế để giải tỏa căng thẳng chỉ trong 5–20 phút.
 
 Hệ thống bao gồm:
 
@@ -30,13 +30,13 @@ Cậu học đủ. Nhưng khi bước vào hành lang, tim bắt đầu đập n
 Tay lạnh. Đầu óc trống rỗng.
 
 Vũ mở AnMind.  
-Chọn “Reset 3 phút”.
+Chọn “Reset 5 phút”.
 
 Điện thoại rung theo nhịp thở.  
 Không cần nhìn màn hình.  
 Chỉ cần làm theo.
 
-Sau 180 giây, nhịp tim chậm lại.  
+Sau 300 giây, nhịp tim chậm lại.  
 Tâm trí ổn định hơn.
 
 Vũ bước vào phòng thi không phải với sự tự tin tuyệt đối —  
