@@ -187,9 +187,37 @@ Ritual hóa việc chăm sóc tinh thần, đặc biệt là Reset System và Mo
 
 # 4. Khoảng Trống Thị Trường & Cơ hội
 
-## 4.1 Thiếu công cụ “cấp cứu tâm trí” 1–3 phút
+Phân tích này kết hợp:
 
-Chưa có ứng dụng nào tối ưu chuyên sâu cho can thiệp tức thời siêu ngắn.
+- Khảo sát người dùng (https://drive.google.com/file/d/1Pg9REMwnD9AJaaZGMTRrFF3PXLoIGmzF/view?usp=sharing)
+- Nghiên cứu khoa học
+- Phân tích các ứng dụng hiện có trên thị trường
+
+Mục tiêu là xác định các **khoảng trống thị trường và cơ hội thiết kế cho AnMind**.
+
+## 4.1. Micro-Intervention: Nhu cầu ổn định tâm trí nhanh
+
+![overthinking](https://github.com/L01-B-n-chang-linh-ng-lam/anmind/blob/93f5d76aa393d4dbd6eb7488db0f7daadb1a4e6c/assets/overthinking.png)
+![burnout](https://github.com/L01-B-n-chang-linh-ng-lam/anmind/blob/93f5d76aa393d4dbd6eb7488db0f7daadb1a4e6c/assets/burnout.png)
+
+### Data Insight
+
+Trong khảo sát người dùng:
+
+- **55%** thường xuyên gặp tình trạng *overthinking*  
+- **60%** thường xuyên cảm thấy *burnout* sau học tập hoặc công việc  
+
+Tuy nhiên khi stress, người dùng thường:
+
+![stress](https://github.com/L01-B-n-chang-linh-ng-lam/anmind/blob/93f5d76aa393d4dbd6eb7488db0f7daadb1a4e6c/assets/stress.png)
+
+| Hành vi | Tỷ lệ |
+|---|---|
+| Lướt mạng xã hội | **85%** |
+| Xem video / nghe nhạc | **70%** |
+| Thực hành thiền / thở | **30%** |
+
+Điều này cho thấy thiền **chưa phải hành vi phản xạ khi căng thẳng**.
 
 ## 4.2 Thiếu mô hình đồng hành người thật thời gian thực
 
