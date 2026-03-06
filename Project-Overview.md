@@ -24,8 +24,6 @@ Tính năng này cho phép người dùng nhanh chóng lấy lại sự tập tr
 
 #### 👩‍🎓 Câu chuyện người dùng
 
-#### 👨‍💼 Câu chuyện người dùng
-
 Vũ, một nhân viên văn phòng, thường kết thúc công việc vào khoảng **9 giờ tối**.
 
 Sau một ngày dài, anh trở về nhà với một suy nghĩ quen thuộc:
