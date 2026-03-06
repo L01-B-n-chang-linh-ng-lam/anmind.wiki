@@ -22,8 +22,7 @@ MVP không nhằm xây dựng đầy đủ hệ sinh thái, mà nhằm kiểm ch
 
 ### Reset System (Hệ thống điều chỉnh trạng thái)
 
-- **Quick Reset**: 30–120 giây  
-- **Deep Reset**: 3–5 phút  
+- **Quick Reset**: 5-15 phút
 - Hướng dẫn thở trực quan (không cần nhìn màn hình liên tục)  
 - Phản hồi rung (haptic feedback) để đồng bộ nhịp thở  
 - Hoạt động hoàn toàn offline  
