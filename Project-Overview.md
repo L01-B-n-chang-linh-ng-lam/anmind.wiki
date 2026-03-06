@@ -12,7 +12,7 @@ Thay vì là một công cụ thiền mang tính ràng buộc hoặc yêu cầu 
 
 #### 🔍 Mô tả chi tiết
 
-Reset System là tính năng trung tâm của AnMind, được thiết kế để giải tỏa căng thẳng chỉ trong 5–20 phút.
+Reset System là tính năng trung tâm của AnMind, được thiết kế để giải tỏa căng thẳng chỉ trong 5–15 phút.
 
 Hệ thống bao gồm:
 
@@ -24,23 +24,52 @@ Tính năng này cho phép người dùng nhanh chóng lấy lại sự tập tr
 
 #### 👩‍🎓 Câu chuyện người dùng
 
-Vũ, sinh viên năm 4, đang ngồi trước phòng thi cuối kỳ môn Phát triển Ứng dụng trên Thiết bị Di động.
+#### 👨‍💼 Câu chuyện người dùng
 
-Cậu học đủ. Nhưng khi bước vào hành lang, tim bắt đầu đập nhanh.
-Tay lạnh. Đầu óc trống rỗng.
+Vũ, một nhân viên văn phòng, thường kết thúc công việc vào khoảng **9 giờ tối**.
+
+Sau một ngày dài, anh trở về nhà với một suy nghĩ quen thuộc:
+
+> “Hôm nay mình sẽ ngủ sớm.”
+
+Nhưng rồi Vũ mở điện thoại.
+
+Chỉ định **xem một video review phim** trước khi ngủ.  
+Một video trở thành hai.  
+Hai trở thành cả một chuỗi video.
+
+Khi nhìn lại đồng hồ, đã **2 giờ sáng**.
+
+Sáng hôm sau, Vũ thức dậy mệt mỏi, uể oải và thiếu năng lượng cho ngày làm việc mới.
+
+Một hôm, Minh được bạn giới thiệu về **AnMind**.
+
+Tối hôm đó, khi cầm điện thoại lên và chuẩn bị lướt mạng xã hội như thường lệ, anh chợt nghĩ:
+
+> “Thử thiền xem sao. Dù sao cũng chỉ mất 5 phút.”
 
 Vũ mở AnMind.  
-Chọn “Reset 5 phút”.
+Chọn **Reset 5 phút**.
 
-Điện thoại rung theo nhịp thở.  
+Điện thoại rung nhẹ theo nhịp thở.  
 Không cần nhìn màn hình.  
-Chỉ cần làm theo.
+Chỉ cần hít vào — thở ra.
 
-Sau 300 giây, nhịp tim chậm lại.  
-Tâm trí ổn định hơn.
+Sau vài phút, đầu óc anh bớt căng thẳng hơn.
 
-Vũ bước vào phòng thi không phải với sự tự tin tuyệt đối —  
-mà với trạng thái có thể kiểm soát được.
+Thay vì tiếp tục lướt mạng, Vũ đặt điện thoại xuống và đi ngủ.
+
+Sáng hôm sau, anh thức dậy **tỉnh táo và dễ chịu hơn bình thường**.
+
+Không phải vì một thay đổi lớn.
+
+Chỉ vì **5 phút tĩnh lặng trước khi ngủ**.
+
+Tối hôm sau, khi chuẩn bị nghỉ ngơi, Minh lại mở AnMind.
+
+Lần này không phải vì tò mò.
+
+Mà vì anh **muốn lặp lại cảm giác đó một lần nữa**.
 
 ---
 
@@ -105,7 +134,7 @@ Chỉ mất 10 giây.
 Tuần thứ hai, hệ thống hiển thị:
 
 - Stress cao nhất vào ngày có deadline
-- Sau mỗi Reset 2 phút, mức lo âu giảm trung bình 25%
+- Sau mỗi Reset 5 phút, mức lo âu giảm trung bình 25%
 - Những ngày tham gia Trạm thiền, điểm cảm xúc ổn định hơn
 
 Lâm Vũ bắt đầu nhận ra:
@@ -155,7 +184,7 @@ Mục đích cốt lõi của dự án là giúp người dùng **lấy lại qu
 
 Phát triển hệ thống Reset System có khả năng:
 
-* Ổn định nhịp thở và trạng thái thần kinh trong 1–3 phút
+* Ổn định nhịp thở và trạng thái thần kinh trong 5-15 phút
 * Giảm mức độ căng thẳng chủ quan
 * Phù hợp với các tình huống khẩn cấp (trước cuộc họp, trước thuyết trình, khi lo âu tăng cao)
 
