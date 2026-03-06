@@ -60,7 +60,6 @@ Thay vì tiếp tục lướt mạng, Vũ đặt điện thoại xuống và đi
 Sáng hôm sau, anh thức dậy **tỉnh táo và dễ chịu hơn bình thường**.
 
 Không phải vì một thay đổi lớn.
-
 Chỉ vì **5 phút tĩnh lặng trước khi ngủ**.
 
 Tối hôm sau, khi chuẩn bị nghỉ ngơi, Minh lại mở AnMind.
@@ -122,35 +121,50 @@ Thay vì chỉ hiển thị dữ liệu khô khan, hệ thống hướng tới v
 
 #### 👩‍🎓 Câu chuyện người dùng
 
-Lâm Vũ, sinh viên năm cuối, đang thực tập và làm luận văn.
+Lâm Vũ là sinh viên năm cuối, vừa thực tập vừa hoàn thành luận văn.
 
-Cô luôn cảm thấy mình “mệt”, nhưng không biết chính xác vì sao.
+Những ngày gần deadline hoặc trước buổi thuyết trình, cô thường cảm thấy căng thẳng và khó tập trung.  
+Nhưng cảm giác đó đến khá bất chợt, và Vũ không biết nên xử lý như thế nào.
 
-Tuần đầu tiên, cô ghi mood mỗi tối.  
-Chỉ mất 10 giây.
+Một hôm, khi cảm thấy lo lắng trước buổi thuyết trình, Vũ mở AnMind và thử **Reset 5 phút**.
 
-Tuần thứ hai, hệ thống hiển thị:
+Trước khi bắt đầu, ứng dụng hỏi:
 
-- Stress cao nhất vào ngày có deadline
-- Sau mỗi Reset 5 phút, mức lo âu giảm trung bình 25%
-- Những ngày tham gia Trạm thiền, điểm cảm xúc ổn định hơn
+> “Bạn đang cảm thấy thế nào?”
 
-Lâm Vũ bắt đầu nhận ra:
+Lâm Vũ chọn **Lo lắng**.
 
-Không phải cô “yếu”.  
-Cô chỉ chưa có công cụ điều tiết đúng thời điểm.
+Sau khi thiền xong, ứng dụng hỏi lại:
 
-Hệ thống gợi ý:
+> “Bây giờ bạn cảm thấy thế nào?”
 
-> “Bạn muốn đặt Reset tự động trước mỗi buổi thuyết trình?”
+Lâm Vũ chọn **Bình tĩnh hơn**.
 
-Lâm Vũ đồng ý.
+Sau vài ngày sử dụng, Lâm Vũ bắt đầu ghi lại cảm xúc trước và sau mỗi lần thiền.
 
-Hai tuần sau, cô thấy mức stress trước thuyết trình giảm dần.  
-Cô bắt đầu chủ động dùng Reset trước khi áp lực tăng cao.
+Biểu đồ trong ứng dụng cho thấy một xu hướng khá rõ:
 
-Cô không chỉ theo dõi cảm xúc.  
-Cô thay đổi hành vi của mình.
+- Mức stress thường tăng cao **trước những buổi thuyết trình**
+- Sau khi thực hiện Reset ngắn, cảm xúc thường **ổn định hơn**
+
+Nhìn vào những ghi nhận này, Lâm Vũ nhận ra rằng:
+
+> Căng thẳng không đến ngẫu nhiên.  
+> Nó thường xuất hiện trước những tình huống cụ thể.
+
+Ứng dụng gợi ý một thói quen đơn giản:
+
+> “Nếu bạn cảm thấy căng thẳng trước khi thuyết trình, hãy thử Reset 5 phút.”
+
+Từ đó, trước mỗi buổi thuyết trình hoặc khi chuẩn bị bước vào một cuộc họp quan trọng,  
+Lâm Vũ thường mở AnMind và thực hiện một phiên Reset ngắn.
+
+Dần dần, việc thiền vài phút trước những tình huống áp lực trở thành **một phản xạ quen thuộc**.
+
+Không phải vì ứng dụng nhắc nhở liên tục,  
+mà vì Lâm Vũ đã hình thành một thói quen nhỏ:
+
+**Khi căng thẳng → dừng lại vài phút để hít thở.**
 
 ---
 
