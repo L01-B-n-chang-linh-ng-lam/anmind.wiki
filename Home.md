@@ -13,7 +13,7 @@ AnMind là một hệ sinh thái thiền số được thiết kế nhằm hỗ 
 
 Khác với các ứng dụng thiền truyền thống tập trung vào thư viện nội dung lớn hoặc liệu trình dài hạn, AnMind ưu tiên:
 
-- Can thiệp cảm xúc tức thời (1–3 phút)  
+- Can thiệp cảm xúc tức thời (5–20 phút)  
 - Kết nối cộng đồng theo thời gian thực  
 - Thiết kế dựa trên khoa học hành vi  
 
