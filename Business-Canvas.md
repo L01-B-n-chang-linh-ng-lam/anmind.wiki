@@ -18,7 +18,7 @@
 
 ## Unique Value Position (UVP) — Điểm khác biệt so với sản phẩm hiện có
 
-**AnMind — Công cụ “Reset tức thời” offline-first: ổn định trạng thái tinh thần trong 30–180 giây, ở mọi nơi, không cần âm thanh hay internet.**
+**AnMind — Công cụ “Reset tức thời” offline-first: ổn định trạng thái tinh thần trong 5-15 phút, ở mọi nơi, không cần âm thanh hay internet.**
 
 ### Điểm khác biệt cốt lõi
 - **Reset-first (utility-focused)**: thay vì kho nội dung dài, AnMind ưu tiên các công cụ thao tác nhanh (Quick/Deep/Stabilize) để người dùng hạ nhiệt tức thì.  
