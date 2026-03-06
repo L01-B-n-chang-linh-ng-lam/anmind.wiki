@@ -62,7 +62,7 @@ Sáng hôm sau, anh thức dậy **tỉnh táo và dễ chịu hơn bình thư�
 Không phải vì một thay đổi lớn.
 Chỉ vì **5 phút tĩnh lặng trước khi ngủ**.
 
-Tối hôm sau, khi chuẩn bị nghỉ ngơi, Minh lại mở AnMind.
+Tối hôm sau, khi chuẩn bị nghỉ ngơi, Vũ lại mở AnMind.
 
 Lần này không phải vì tò mò.
 
