@@ -40,7 +40,7 @@ Khi nhìn lại đồng hồ, đã **2 giờ sáng**.
 
 Sáng hôm sau, Vũ thức dậy mệt mỏi, uể oải và thiếu năng lượng cho ngày làm việc mới.
 
-Một hôm, Minh được bạn giới thiệu về **AnMind**.
+Một hôm, Vũ được bạn giới thiệu về **AnMind**.
 
 Tối hôm đó, khi cầm điện thoại lên và chuẩn bị lướt mạng xã hội như thường lệ, anh chợt nghĩ:
 
