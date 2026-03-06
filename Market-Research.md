@@ -298,7 +298,7 @@ Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC6305886/
 
 ### Opportunity
 
-AnMind có thể áp dụng **behavioral design** để hỗ trợ habit formation:
+AnMind có thể áp dụng **behavioral design** để hỗ trợ hình thành thói quen:
 
 - Daily meditation reminder
 - Meditation streak
