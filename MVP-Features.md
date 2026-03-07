@@ -110,7 +110,7 @@ Nếu MVP chứng minh được giá trị này, AnMind có nền tảng vững 
 | Impact / Effort | Low | High |
 | --- | --- | --- |
 | Low | - Simple Progress Visualization | Tạm thời chưa có |
-| High | - Quick Reset <br> - One-tap Start <br> -  Silent Mode <br> - Mood Check-in <br> - Local Reminder | - Offline-first Architecture <br> - Deep Reset <br>
+| High | - Quick Reset <br> - One-tap Start <br> -  Silent Mode <br> - Mood Check-in <br> - Local Reminder | - Offline-first Architecture <br>
 
 ## 1. High impact — Low effort
 ### Quick Reset
@@ -176,18 +176,6 @@ Nếu MVP chứng minh được giá trị này, AnMind có nền tảng vững 
     - Phải xử lý các tình huống ngoại lệ liên quan đến mất kết nối hoặc xung đột dữ liệu.
 
 > Offline-first phản ánh định hướng của AnMind như một công cụ hỗ trợ tức thời, luôn khả dụng khi người dùng cần.
-
-### Deep Reset
-
-- Mức độ ảnh hưởng: Cao
-    - Giúp người dùng duy trì trạng thái ổn định lâu hơn sau khi Quick Reset mang lại hiệu quả ban đầu.
-    - Mở rộng phạm vi sử dụng cho các tình huống cần điều chỉnh trạng thái sâu hơn khi người dùng có nhiều thời gian hơn.
-
-- Độ khó triển khai: Cao
-    - Cần tinh chỉnh trải nghiệm người dùng để đảm bảo phiên Reset kéo dài vẫn tự nhiên và dễ duy trì.
-    - Phải kiểm thử nhiều lần các luồng trải nghiệm dài nhằm hạn chế việc người dùng mất tập trung hoặc dừng giữa chừng.
-
-> Nếu Quick Reset giúp ổn định nhanh, Deep Reset giúp củng cố trạng thái cân bằng trong thời gian dài hơn.
 
 ---
 
