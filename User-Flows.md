@@ -101,6 +101,8 @@ Nếu người dùng đã có tài khoản, người dùng chọn **Đăng nhậ
 
 Sau khi đăng nhập, ứng dụng đưa người dùng **trở lại đúng màn hình họ đang dùng trước đó**.
 
+![Authen](./images/mobile-login.drawio.png)
+
 ---
 
 ## 3. Luồng sử dụng Reset System
@@ -178,6 +180,8 @@ Sau đó, dựa vào câu trả lời mà ứng dụng có thể gợi ý:
 -   Thêm một Reset
 -   Tham gia Trạm thiền
 -   Quay về trang chính
+
+![Quick Reset](./images/mobile-quick-reset.drawio.png)
 
 ---
 
@@ -258,6 +262,8 @@ Người dùng có thể:
 -   gửi một reaction nhẹ (🌿 / 🙏 / 💙)
 -   tham gia phiên tiếp theo
 -   quay lại trang chính
+
+![Station](./images/mobile-station.drawio.png)
 
 ---
 
