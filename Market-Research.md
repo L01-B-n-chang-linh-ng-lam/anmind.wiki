@@ -188,7 +188,7 @@ Ví dụ:
 
 | Ứng dụng | Điểm mạnh cốt lõi | Trọng tâm | Hạn chế | Cơ hội cho AnMind |
 |------------|------------------|-----------|------------|------------------|
-| Insight Timer | Nội dung miễn phí khổng lồ | Thư viện đa dạng | Thiếu can thiệp nhanh | Tập trung 1–3 phút |
+| Insight Timer | Nội dung miễn phí khổng lồ | Thư viện đa dạng | Thiếu can thiệp nhanh | Tập trung 5–15 phút |
 | Forest | Gamification mạnh | Năng suất | Không xử lý cảm xúc | Commitment + thiền |
 | Calm | Hệ sinh thái lâm sàng | Giải pháp dài hạn | Thiếu cộng đồng | Phân khúc phổ thông |
 | Headspace | AI & RCT | Cá nhân hóa | Thiếu kết nối thật | Thiền đồng bộ |
