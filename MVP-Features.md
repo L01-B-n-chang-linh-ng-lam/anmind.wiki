@@ -86,10 +86,7 @@ Giúp người dùng cảm nhận rõ: **“Mình đang cải thiện.”**
 
 ### Local Reminder (Nhắc nhở cục bộ – tùy chọn)
 
-- Nhắc Reset trước các tình huống lặp lại:
-  - Trước buổi họp
-  - Trước kỳ thi
-  - Trước buổi thuyết trình
+- Nhắc Reset tại các thời điểm lặp lại
 - Thông báo chạy trực tiếp trên thiết bị
 - Không phụ thuộc máy chủ
 
