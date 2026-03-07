@@ -109,7 +109,7 @@ Calm xây dựng hệ sinh thái:
 
 - Giá cao  
 - Thiếu cộng đồng thời gian thực  
-- Không tập trung can thiệp 1–3 phút  
+- Không tập trung can thiệp 5–15 phút  
 
 ### Cơ hội cho AnMind
 
