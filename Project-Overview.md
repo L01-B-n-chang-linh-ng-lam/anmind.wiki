@@ -1,5 +1,8 @@
 # Giới Thiệu Dự Án
 
+## AnMind  
+**Slogan:** *Reset tâm trí, làm chủ nhịp sống số.*
+
 **AnMind** là một hệ sinh thái thiền số được thiết kế nhằm hỗ trợ người trẻ hiện đại và người đi làm lâu năm thoát khỏi vòng lặp lo âu (overthinking) và tình trạng kiệt sức (burnout) trong bối cảnh thế giới số luôn tràn ngập thông báo, áp lực và kích thích liên tục.
 
 Thay vì là một công cụ thiền mang tính ràng buộc hoặc yêu cầu cam kết dài hạn, AnMind được xây dựng như một **“nút tạm dừng” thông minh** – cho phép người dùng tái tạo năng lượng, điều chỉnh cảm xúc và kết nối lại với chính mình bất cứ khi nào cần thiết.
