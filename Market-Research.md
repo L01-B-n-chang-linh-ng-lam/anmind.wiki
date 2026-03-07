@@ -43,7 +43,7 @@ Trọng tâm là xây dựng **lòng tin (trust)**.
 
 ### Điểm hạn chế
 
-- Thiếu can thiệp tức thời 1–3 phút  
+- Thiếu can thiệp tức thời 5–15 phút  
 - Chưa tối ưu thiền đồng bộ thời gian thực  
 - Tập trung chiều rộng nội dung hơn chiều sâu trải nghiệm  
 
