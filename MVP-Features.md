@@ -80,6 +80,8 @@ Cách tiếp cận này giúp:
 
 Nếu tính năng này chứng minh được giá trị đối với người dùng, các phiên bản sau của AnMind có thể phát triển **hệ thống thiền đồng bộ thời gian thực tích hợp trực tiếp trong ứng dụng**.
 
+---
+
 ### Mood Check-in (Ghi nhận cảm xúc nhanh)
 
 - Ghi nhận cảm xúc bằng **1 thao tác**
