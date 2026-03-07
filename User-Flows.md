@@ -17,25 +17,6 @@ Các luồng tương tác của AnMind tuân theo các nguyên tắc:
 
 ---
 
-# 🧭 AnMind -- User Flows
-
-Trang này mô tả các **luồng người dùng (User Flows)** cốt lõi trong phiên bản MVP của AnMind.  
-Các luồng được thiết kế theo tư duy **ứng dụng tiện ích trên di động**, ưu tiên can thiệp nhanh và giảm tối đa gánh nặng nhận thức khi người dùng đang căng thẳng.
-
----
-
-## 1. Nguyên tắc thiết kế luồng người dùng
-
-Các luồng tương tác của AnMind tuân theo các nguyên tắc:
-
-- Giả định người dùng đang ở trạng thái stress hoặc lo âu
-- Giảm tối đa số bước và lựa chọn
-- Không ép đăng ký hoặc cung cấp thông tin cá nhân sớm
-- Hành động quan trọng nhất luôn hiển thị đầu tiên
-- Không có luồng cụt gây bối rối
-
----
-
 ## 2. Luồng đăng ký / đăng nhập
 
 ### Mục tiêu
