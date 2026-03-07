@@ -148,19 +148,22 @@ Nhấn mạnh “con người thật đồng hành cùng con người thật”.
 
 ### Insight & Bài toán người dùng
 
-Ứng dụng tạo thói quen truyền thống:
+Nhiều ứng dụng tạo thói quen truyền thống thường:
 
-- Khô khan  
-- Tập trung số liệu  
-- Dễ gây bỏ cuộc  
+- quá khô khan
+- tập trung vào số liệu và checklist
+- khiến người dùng dễ bỏ cuộc sau một thời gian
 
-Fabulous biến thói quen thành “nghi lễ” cảm xúc, dựa trên behavioral science.
+Fabulous tiếp cận vấn đề theo cách khác.  
+Ứng dụng biến việc xây dựng thói quen thành "những nghi thức nhỏ mang tính cảm xúc", dựa trên các nguyên lý của behavioral science.
+
+Thay vì chỉ yêu cầu người dùng hoàn thành nhiệm vụ, Fabulous cố gắng tạo ra cảm giác "ý nghĩa và động lực nội tại" khi thực hiện các thói quen hằng ngày.
 
 ### Góc nhìn chiến lược
 
-- Thiết kế hành vi thay vì dựa vào ý chí  
-- Không phán xét khi gián đoạn  
-- Tạo kết nối cảm xúc  
+- Khuyến khích từng bước nhỏ thay vì thay đổi lớn ngay lập tức
+- Không tạo cảm giác thất bại khi người dùng bỏ lỡ một ngày
+- Sử dụng storytelling và trải nghiệm cảm xúc để duy trì động lực
 
 ### Điểm hạn chế
 
@@ -169,7 +172,15 @@ Fabulous biến thói quen thành “nghi lễ” cảm xúc, dựa trên behavi
 
 ### Cơ hội cho AnMind
 
-Ritual hóa việc chăm sóc tinh thần, đặc biệt là Reset System và Mood Tracking.
+AnMind có thể áp dụng cách tiếp cận tương tự trong việc xây dựng thói quen, nhưng tập trung vào **sức khỏe tinh thần**.
+
+Ví dụ:
+
+- biến việc thiền ngắn thành một nghi thức nhỏ trong ngày
+- sử dụng Reset sessions như một thói quen giúp ổn định tâm trí
+- kết hợp Mood Tracking để người dùng nhận ra sự thay đổi trong trạng thái cảm xúc
+
+Điều này giúp việc chăm sóc tâm trí trở thành một phần tự nhiên của cuộc sống hằng ngày, thay vì chỉ là một hoạt động khi người dùng gặp căng thẳng.
 
 ---
 
@@ -181,7 +192,7 @@ Ritual hóa việc chăm sóc tinh thần, đặc biệt là Reset System và Mo
 | Forest | Gamification mạnh | Năng suất | Không xử lý cảm xúc | Commitment + thiền |
 | Calm | Hệ sinh thái lâm sàng | Giải pháp dài hạn | Thiếu cộng đồng | Phân khúc phổ thông |
 | Headspace | AI & RCT | Cá nhân hóa | Thiếu kết nối thật | Thiền đồng bộ |
-| Fabulous | Behavioral design | Xây dựng thói quen | Không chuyên sâu tâm trí | Ritual hóa tinh thần |
+| Fabulous | Behavioral design | Xây dựng thói quen | Không chuyên sâu tâm trí | Tập trung vào tinh thần |
 
 ---
 
