@@ -62,6 +62,24 @@ Giải pháp này giúp tăng **độ tin cậy**, **khả dụng**.
 
 ---
 
+### Meditation Station (Trạm thiền cộng đồng)
+
+- Cho phép người dùng tham gia **các phiên thiền theo lịch** cùng cộng đồng
+- Hiển thị thông tin phiên thiền (ví dụ: *Trạm 21:30*)
+- Hiển thị số người đang tham gia phiên thiền
+- Mỗi phiên thiền được tổ chức thông qua **link Google Meet**
+
+Trong giai đoạn **MVP**, AnMind không tự triển khai hạ tầng thiền đồng bộ thời gian thực.  
+Thay vào đó, ứng dụng tận dụng các nền tảng họp trực tuyến sẵn có như **Google Meet** để tổ chức các phiên thiền cộng đồng.
+
+Cách tiếp cận này giúp:
+
+- Kiểm chứng nhu cầu **thiền cùng cộng đồng**
+- Tăng động lực duy trì thói quen thiền
+- Giảm đáng kể độ phức tạp kỹ thuật trong giai đoạn đầu
+
+Nếu tính năng này chứng minh được giá trị đối với người dùng, các phiên bản sau của AnMind có thể phát triển **hệ thống thiền đồng bộ thời gian thực tích hợp trực tiếp trong ứng dụng**.
+
 ### Mood Check-in (Ghi nhận cảm xúc nhanh)
 
 - Ghi nhận cảm xúc bằng **1 thao tác**
@@ -110,7 +128,7 @@ Nếu MVP chứng minh được giá trị này, AnMind có nền tảng vững 
 | Impact / Effort | Low | High |
 | --- | --- | --- |
 | Low | - Simple Progress Visualization | Tạm thời chưa có |
-| High | - Quick Reset <br> - One-tap Start <br> -  Silent Mode <br> - Mood Check-in <br> - Local Reminder | - Offline-first Architecture <br>
+| High | - Quick Reset <br> - One-tap Start <br> -  Silent Mode <br> - Mood Check-in <br> - Local Reminder <br> - Meditation Station | - Offline-first Architecture <br>
 
 ## 1. High impact — Low effort
 ### Quick Reset
@@ -159,6 +177,20 @@ Nếu MVP chứng minh được giá trị này, AnMind có nền tảng vững 
     - Không yêu cầu xử lý dữ liệu phức tạp hoặc hạ tầng backend trong phạm vi MVP.
 
 > Đây là chức năng then chốt giúp đánh giá liệu MVP AnMind có thực sự mang lại giá trị cho người dùng hay không.
+
+---
+
+### Meditation Station
+
+- **Mức độ ảnh hưởng:** Cao  
+  - Tăng động lực duy trì thiền thông qua yếu tố cộng đồng.  
+  - Giúp người dùng cảm thấy họ không thực hành một mình.
+
+- **Độ khó triển khai:** Thấp – trung bình  
+  - Trong MVP, các phiên thiền được tổ chức thông qua **Google Meet** thay vì xây dựng hạ tầng realtime riêng.  
+  - Ứng dụng chỉ cần hiển thị lịch phiên thiền và cung cấp link tham gia.
+
+> Cách tiếp cận này giúp kiểm chứng nhu cầu **thiền cộng đồng** trước khi phát triển hệ thống thiền đồng bộ trực tiếp trong ứng dụng.
 
 ---
 
