@@ -17,95 +17,266 @@ Các luồng tương tác của AnMind tuân theo các nguyên tắc:
 
 ---
 
-## 2. Luồng khởi động nhanh
+# 🧭 AnMind -- User Flows
 
-Ngay trong lần mở ứng dụng đầu tiên, người dùng có thể bắt đầu Reset mà không cần đăng nhập, không cần onboarding và không cần hướng dẫn.
-
-Màn hình chính hiển thị rõ nút **“Reset now”**, cho phép can thiệp cảm xúc ngay lập tức.  
-Đây là luồng quan trọng nhất trong toàn bộ MVP.
-
-![User flow Quick reset](./images/quick_reset.png)
-
+Trang này mô tả các **luồng người dùng (User Flows)** cốt lõi trong phiên bản MVP của AnMind.  
+Các luồng được thiết kế theo tư duy **ứng dụng tiện ích trên di động**, ưu tiên can thiệp nhanh và giảm tối đa gánh nặng nhận thức khi người dùng đang căng thẳng.
 
 ---
 
-## 3. Luồng đăng ký / đăng nhập (trì hoãn)
+## 1. Nguyên tắc thiết kế luồng người dùng
 
-Đăng ký và đăng nhập **không bắt buộc** trong MVP.
+Các luồng tương tác của AnMind tuân theo các nguyên tắc:
 
-Sau khi người dùng đã sử dụng Reset một số lần và nhận thấy giá trị, ứng dụng có thể gợi ý nhẹ việc đăng nhập để lưu tiến trình. Người dùng có thể đăng nhập hoặc bỏ qua mà không ảnh hưởng đến trải nghiệm chính.
-
-Mục tiêu của luồng này là **trì hoãn mọi ràng buộc cho đến khi giá trị đã được chứng minh**.
-
-![User flow Authen](./images/login.png)
-
----
-
-## 4. Luồng sử dụng Reset System
-
-Từ màn hình chính, người dùng có thể bắt đầu Reset ngay lập tức. Việc chọn loại Reset (Quick hoặc Deep) là tùy chọn và có thể bỏ qua.
-
-Trong quá trình Reset, ứng dụng sử dụng hướng dẫn thở trực quan kết hợp phản hồi rung, không yêu cầu người dùng nhìn màn hình liên tục và không có pop-up hay gián đoạn.
-
-Sau khi Reset kết thúc, người dùng quay lại trạng thái sẵn sàng tiếp tục công việc.
-
-Với người dùng đã quen, ứng dụng hỗ trợ thao tác rút gọn để bắt đầu Quick Reset ngay lập tức.
-
-![User flow Reset system](./images/reset_system.png)
+- Giả định người dùng đang ở trạng thái stress hoặc lo âu
+- Giảm tối đa số bước và lựa chọn
+- Không ép đăng ký hoặc cung cấp thông tin cá nhân sớm
+- Hành động quan trọng nhất luôn hiển thị đầu tiên
+- Không có luồng cụt gây bối rối
 
 ---
 
-## 5. Luồng kết thúc Reset và ghi nhận cảm xúc
+## 2. Luồng đăng ký / đăng nhập
 
-Sau khi hoàn thành Reset, người dùng có thể ghi nhận cảm xúc bằng một thao tác đơn giản. Việc ghi nhận này là tùy chọn, không có câu hỏi dài và không mang tính đánh giá.
+### Mục tiêu
 
-Sau đó, người dùng quay lại màn hình chính mà không bị yêu cầu thêm hành động nào khác.
+Cho phép người dùng bắt đầu sử dụng ứng dụng **ngay lập tức**, ngay cả
+khi chưa tạo tài khoản.
 
----
-
-## 6. Luồng ghi nhận cảm xúc (Mood Tracking)
-
-Người dùng có thể chủ động ghi nhận trạng thái cảm xúc từ màn hình chính hoặc sau Reset. Việc ghi nhận hoàn thành trong vài giây, dữ liệu được lưu trữ cục bộ và không yêu cầu nhập liệu phức tạp.
-
-Mục tiêu là hỗ trợ **nhận thức bản thân**, không phải phân tích chuyên sâu.
+Đăng ký chỉ xuất hiện khi **người dùng đã cảm nhận được giá trị của ứng
+dụng**.
 
 ---
 
-## 7. Luồng xem tiến trình
+### User Flow
 
-Người dùng có thể truy cập phần tiến trình để xem các chỉ số tổng hợp như số lần Reset đã thực hiện và xu hướng cảm xúc chung.
+#### 1. Mở ứng dụng
 
-Phần này không tạo áp lực thành tích, không so sánh với người khác và cho phép quay lại màn hình chính một cách liền mạch.
+Người dùng mở ứng dụng AnMind.
+
+Màn hình hiển thị tiêu đề ngắn gọn:
+
+> "Bạn đang cảm thấy thế nào lúc này?"
+
+Cùng với các lựa chọn chính:
+
+-   🔵 Reset ngay (5 - 15 phút)
+-   🧘 Tham gia trạm thiền
+-   🌙 Thở cùng AnMind
+
+Ở cuối màn hình:
+
+-   Đăng nhập / Tạo tài khoản (nhỏ, không bắt buộc)
+
+Người dùng có thể **bắt đầu sử dụng ngay** mà không cần đăng nhập.
 
 ---
 
-## 8. Luồng tham gia Trạm thiền đồng bộ (Beta MVP)
+#### 2. Người dùng sử dụng một số tính năng
 
-Trong MVP, Trạm thiền đồng bộ được triển khai ở mức tối giản. Người dùng có thể tham gia và rời Trạm bất kỳ lúc nào.
+Sau khi người dùng:
 
-Trong Trạm không có chat, không có hồ sơ cá nhân và không có tương tác xã hội phức tạp; chỉ hiển thị thông tin cần thiết để tạo cảm giác đồng hành.
+-   Hoàn thành 1 - 2 phiên Reset
+-   Hoặc tham gia Trạm thiền
 
-![User flow Reset station](./images/reset_station.png)
+Ứng dụng hiển thị một thông báo nhẹ:
+
+> "Bạn muốn lưu lại hành trình Reset của mình không?"
+
+Người dùng có thể chọn một trong hai lựa chọn:
+
+-   Tạo tài khoản (khuyến khích)
+-   Để sau
 
 ---
 
-## 9. Luồng nhắc nhở Reset (tùy chọn)
+#### 3. Luồng tạo tài khoản
 
-Dựa trên hành vi lặp lại, ứng dụng có thể gợi ý thiết lập nhắc nhở Reset trước các tình huống quen thuộc. Nhắc nhở được xử lý hoàn toàn trên thiết bị, dễ bật hoặc tắt và không gây spam.
+Nếu người dùng chọn tạo tài khoản, màn hình đăng ký hiển thị **3 lựa chọn nhanh**:
+
+-   Đăng nhập bằng Google
+-   Đăng nhập bằng Apple
+-   Đăng nhập bằng Email
+
+Sau khi đăng ký thành công, để có thêm thông tin về người dùng, ứng dụng hỏi:
+
+> "Bạn muốn AnMind hỗ trợ bạn tốt hơn bằng cách hiểu bạn hơn một chút
+> không?"
+
+Người dùng có thể chọn:
+
+-   Trả lời nhanh các câu hỏi
+-   Bỏ qua
 
 ---
 
-## 10. Các luồng không đưa vào MVP
+#### 4. Luồng đăng nhập
 
-Để giữ đúng vai trò công cụ tiện ích và tránh quá tải nhận thức, MVP **không bao gồm**:
+Nếu người dùng đã có tài khoản, người dùng chọn **Đăng nhập** với các phương thức:
 
-- Mạng xã hội
-- Chat giữa người dùng
-- Gamification (chuỗi ngày, bảng xếp hạng)
-- Onboarding hướng dẫn dài
-- AI coach
+-   Google
+-   Apple
+-   Email
 
-Những luồng này chỉ được xem xét sau khi giá trị cốt lõi đã được chứng minh.
+Sau khi đăng nhập, ứng dụng đưa người dùng **trở lại đúng màn hình họ đang dùng trước đó**.
+
+---
+
+## 3. Luồng sử dụng Reset System
+
+### Mục tiêu
+
+Giúp người dùng **giảm căng thẳng nhanh trong 5 - 15 phút**.
+
+Trải nghiệm phải:
+
+-   Nhanh
+-   Trực quan
+-   Không cần suy nghĩ nhiều
+
+---
+
+### User Flow
+
+#### 1. Người dùng cảm thấy stress
+
+Người dùng mở ứng dụng.
+
+Trên màn hình chính hiển thị một nút lớn nhất:
+
+> 🔵 Reset ngay
+
+- Người dùng nhấn vào và bắt đầu reset.
+
+---
+
+#### 2. Chọn loại Reset phù hợp
+
+- Ứng dụng hiển thị các lựa chọn reset cho người dùng
+
+    -   Loại Reset
+    -   Thời gian
+    -   Mức độ nhẹ / trung bình
+
+- Có thể gợi ý reset dựa vào dữ liệu người dùng
+> "Chúng tôi gợi ý một Reset 7 phút cho bạn."
+
+---
+
+#### 3. Trải nghiệm Reset
+
+Reset bắt đầu. Với các bước thường gồm:
+
+-  Hít thở dẫn hướng
+-  Âm thanh thư giãn
+-  Hướng dẫn tập trung
+-  Kết thúc nhẹ nhàng
+
+Toàn bộ trải nghiệm Reset cố gắng để:
+
+-   Ít tương tác
+-   Ít chữ
+-   Nhiều hướng dẫn bằng âm thanh
+
+---
+
+#### 4. Kết thúc Reset
+
+Màn hình kết thúc hiển thị câu hỏi dành cho người dùng:
+
+> "Bạn cảm thấy thế nào bây giờ?"
+
+Với các lựa chọn:
+
+-   Tốt hơn
+-   Nhẹ hơn một chút
+-   Vẫn chưa ổn
+- Hoặc đánh giá theo thang điểm
+
+Sau đó, dựa vào câu trả lời mà ứng dụng có thể gợi ý:
+-   Thêm một Reset
+-   Tham gia Trạm thiền
+-   Quay về trang chính
+
+---
+
+## 3. Luồng tham gia Trạm thiền đồng bộ
+
+### Mục tiêu
+
+Tạo cảm giác:
+
+-   **Không thiền một mình**
+-   **Được đồng hành bởi cộng đồng**
+
+---
+
+### User Flow
+
+#### 1. Người dùng chọn Trạm thiền
+
+Trên màn hình chín, người dùng nhấn:
+
+🧘 **Trạm thiền đang diễn ra**
+
+---
+
+### 2. Màn hình Trạm thiền
+
+Hiển thị:
+
+-   Số người đang thiền
+-   Thời gian phiên
+-   Loại thiền
+
+Ví dụ:
+
+> Trạm thiền 10 phút -- Thở sâu -- 124 "đồng thiền" đang tham gia
+
+Ứng dụng hiển thị hai lựa chọn cho người dùng:
+
+-   Tham gia ngay
+-   Xem trạm khác
+
+---
+
+### 3. Chuẩn bị trước khi vào
+
+Nếu người dùng chọn tham gia. Ứng dụng hiển thị màn hình chuẩn bị gồm:
+-   Nhạc nền nhẹ
+-   Đếm ngược thời gian đến phiên thiền
+
+Khi đó người dùng có thể chọn:
+-   Vào ngay
+-   Hoặc rời trạm
+
+---
+
+### 4. Trải nghiệm thiền đồng bộ
+
+Phiên thiền bắt đầu.
+
+Màn hình hiển thị:
+
+-   Animation nhịp thở
+-   Thời gian còn lại
+-   Số người đang thiền
+
+---
+
+### 5. Kết thúc phiên
+
+Sau khi kết thúc:
+
+Hiển thị:
+
+> "Bạn vừa thiền cùng 124 người."
+
+Người dùng có thể:
+
+-   gửi một reaction nhẹ (🌿 / 🙏 / 💙)
+-   tham gia phiên tiếp theo
+-   quay lại trang chính
 
 ---
 

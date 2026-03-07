@@ -2,7 +2,7 @@
 
 ## Bảng tổng hợp Business Model Canvas (AnMind)
 
-![Business Canvas](./images/business_canvas.jpg)
+![Business Canvas](./images/business_canvas.png)
 
 ---
 
