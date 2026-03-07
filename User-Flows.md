@@ -185,14 +185,16 @@ Sau đó, dựa vào câu trả lời mà ứng dụng có thể gợi ý:
 
 ---
 
-## 3. Luồng tham gia Trạm thiền đồng bộ
+## 3. Luồng tham gia Trạm thiền cộng đồng
 
 ### Mục tiêu
 
 Tạo cảm giác:
 
--   **Không thiền một mình**
--   **Được đồng hành bởi cộng đồng**
+- **Không thiền một mình**
+- **Được đồng hành bởi cộng đồng**
+
+Trong giai đoạn MVP, các phiên thiền cộng đồng được tổ chức thông qua **Google Meet** thay vì hệ thống thiền đồng bộ trực tiếp trong ứng dụng.
 
 ---
 
@@ -200,68 +202,77 @@ Tạo cảm giác:
 
 #### 1. Người dùng chọn Trạm thiền
 
-Trên màn hình chín, người dùng nhấn:
+Trên màn hình chính, người dùng nhấn:
 
-🧘 **Trạm thiền đang diễn ra**
+🧘 **Trạm thiền**
 
 ---
 
-### 2. Màn hình Trạm thiền
+### 2. Màn hình danh sách Trạm thiền
 
-Hiển thị:
-
--   Số người đang thiền
--   Thời gian phiên
--   Loại thiền
+Ứng dụng hiển thị các phiên thiền theo lịch.
 
 Ví dụ:
 
-> Trạm thiền 10 phút -- Thở sâu -- 124 "đồng thiền" đang tham gia
-
-Ứng dụng hiển thị hai lựa chọn cho người dùng:
-
--   Tham gia ngay
--   Xem trạm khác
-
----
-
-### 3. Chuẩn bị trước khi vào
-
-Nếu người dùng chọn tham gia. Ứng dụng hiển thị màn hình chuẩn bị gồm:
--   Nhạc nền nhẹ
--   Đếm ngược thời gian đến phiên thiền
-
-Khi đó người dùng có thể chọn:
--   Vào ngay
--   Hoặc rời trạm
-
----
-
-### 4. Trải nghiệm thiền đồng bộ
-
-Phiên thiền bắt đầu.
-
-Màn hình hiển thị:
-
--   Animation nhịp thở
--   Thời gian còn lại
--   Số người đang thiền
-
----
-
-### 5. Kết thúc phiên
-
-Sau khi kết thúc:
-
-Hiển thị:
-
-> "Bạn vừa thiền cùng 124 người."
+| Thời gian | Loại thiền | Thời lượng |
+|---|---|---|
+| 07:00 | Reset buổi sáng | 10 phút |
+| 12:30 | Reset giữa ngày | 5 phút |
+| 21:30 | Thở sâu thư giãn | 10 phút |
 
 Người dùng có thể:
 
--   gửi một reaction nhẹ (🌿 / 🙏 / 💙)
--   tham gia phiên tiếp theo
--   quay lại trang chính
+- Chọn một phiên thiền
+- Xem thông tin phiên thiền
+
+---
+
+### 3. Màn hình thông tin phiên thiền
+
+Hiển thị:
+
+- Thời gian bắt đầu
+- Thời lượng phiên thiền
+- Hình thức tham gia (Google Meet)
+
+Ví dụ:
+
+> Trạm thiền 21:30 — Thở sâu — 10 phút
+
+Ứng dụng hiển thị hai lựa chọn:
+
+- **Tham gia phiên thiền**
+- **Quay lại danh sách trạm**
+
+---
+
+### 4. Tham gia phiên thiền
+
+Khi người dùng chọn **Tham gia**, ứng dụng sẽ:
+
+- Mở **link Google Meet**
+- Chuyển người dùng tới phòng thiền cộng đồng
+
+Trong phòng thiền, người dùng có thể:
+
+- Thiền cùng người hướng dẫn
+- Thiền cùng cộng đồng trong thời gian thực
+
+---
+
+### 5. Kết thúc phiên thiền
+
+Sau khi phiên thiền kết thúc và người dùng quay lại ứng dụng:
+
+Ứng dụng hiển thị thông báo:
+
+> Bạn vừa hoàn thành một phiên thiền cộng đồng.
+
+Người dùng có thể:
+
+- Thực hiện **Mood Check-in**
+- Xem **tiến trình thiền**
+- Quay lại **trang chính**
 
 ![Station](./images/mobile-station.drawio.png)
 
