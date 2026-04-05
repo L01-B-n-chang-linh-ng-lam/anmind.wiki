@@ -15,7 +15,7 @@ Thay vì là một công cụ thiền mang tính ràng buộc hoặc yêu cầu 
 
 #### 🔍 Mô tả chi tiết
 
-Reset System là tính năng trung tâm của AnMind, được thiết kế để giải tỏa căng thẳng chỉ trong 3–7 phút.
+Reset System là tính năng trung tâm của AnMind, được thiết kế để giải tỏa căng thẳng chỉ trong 3–10 phút.
 
 Hệ thống bao gồm:
 
